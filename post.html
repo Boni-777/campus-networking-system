@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feed | Campus Networking System</title>
+</head>
+<body>
+
+    <header>
+        <h1>Campus Networking System</h1>
+        <nav>
+            <a href="posts.html">Home / Feed</a> |
+            <a href="search.html">Search</a> |
+            <a href="#">My Profile</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Student Feed</h2>
+            <p>Connect, share resources, ask questions and stay updated.</p>
+        </section>
+
+        <section>
+            <h3>Create a Post</h3>
+
+            <form action="#" method="post">
+
+                <label for="post-type">Post Type:</label>
+                <select id="post-type" name="post-type">
+                    <option value="">Select post type</option>
+                    <option value="resource">Share a Resource</option>
+                    <option value="question">Ask for Help</option>
+                    <option value="update">General Update</option>
+                </select>
+
+                <br><br>
+
+                <label for="post-title">Title:</label>
+                <input type="text" id="post-title" name="post-title"
+                       placeholder="Enter post title" required>
+
+                <br><br>
+
+                <label for="post-content">What's on your mind?</label>
+                <br>
+                <textarea id="post-content" name="post-content"
+                          rows="5" cols="45"
+                          placeholder="Write something..."></textarea>
+
+                <br><br>
+
+                <label for="course">Course Code:</label>
+                <input type="text" id="course" name="course"
+                       placeholder="e.g. SWEG3109">
+
+                <br><br>
+
+                <label for="attachment">Attach a resource (optional):</label>
+                <input type="file" id="attachment" name="attachment">
+
+                <br><br>
+
+                <button type="submit">Publish Post</button>
+                <button type="reset">Clear</button>
+
+            </form>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>Campus Networking System &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
