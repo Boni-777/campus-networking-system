@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pending Student Approvals</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Campus Networking System</h1>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a> |
+            <a href="pending-approvals.html">Pending Approvals</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section>
+            <h2>Pending Student Registrations</h2>
+
+            <p>
+                Review student information and enrollment slips
+                before approving or rejecting their registrations.
+            </p>
+        </section>
+
+        <hr>
+        
+        <!-- Pending Students Table -->
+        <section>
+            <h2>Student Approval Requests</h2>
+
+            <table border="1" cellpadding="10">
+
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Student Name</th>
+                        <th>Student ID</th>
+                        <th>Department</th>
+                        <th>Email</th>
+                        <th>Enrollment Slip</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Abebe Kebede</td>
+                        <td>ETS1001/17</td>
+                        <td>Software Engineering</td>
+                        <td>abebe@gmail.com</td>
+
+                        <td>
+                            <a href="uploads/abebe-slip.pdf">
+                                View Slip
+                            </a>
+                        </td>
+
+                        <td>Pending</td>
+
+                        <td>
+                            <form action="#" method="post">
+                                <button type="submit" name="action"
+                                    value="approve">Approve</button>
+
+                                <button type="submit" name="action"
+                                    value="reject">Reject</button>
+                            </form>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Hana Mohammed</td>
+                        <td>ETS1002/17</td>
+                        <td>Computer Science</td>
+                        <td>hana@gmail.com</td>
+
+                        <td>
+                            <a href="uploads/hana-slip.pdf">
+                                View Slip
+                            </a>
+                        </td>
+
+                        <td>Pending</td>
+
+                        <td>
+                            <form action="#" method="post">
+                                <button type="submit" name="action"
+                                    value="approve">Approve</button>
+
+                                <button type="submit" name="action"
+                                    value="reject">Reject</button>
+                            </form>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Yohannes Tadesse</td>
+                        <td>ETS1003/17</td>
+                        <td>Electrical Engineering</td>
+                        <td>yohannes@gmail.com</td>
+
+                        <td>
+                            <a href="uploads/yohannes-slip.pdf">
+                                View Slip
+                            </a>
+                        </td>
+
+                        <td>Pending</td>
+
+                        <td>
+                            <form action="#" method="post">
+                                <button type="submit" name="action"
+                                    value="approve">Approve</button>
