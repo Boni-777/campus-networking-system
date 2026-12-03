@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ask a Senior</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Community</h1>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashbaord</a></li>
+                <li><a href="posts.html">Posts</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Ask a Senior</h2>
+        <p>Junior students can ask questions here and senior students can answer them.</p>
+
+        <section id="create-question">
+            <h3>Post a New Question</h3>
+            <form action="/posts" method="post">
+                <p>
+                    <label for="post-title">Title</label><br>
+                    <input type="text" id="post-title" name="title" required>
+                </p>
+                <p>
+                    <label for="post-body">Question</label><br>
+                    <textarea id="post-body" name="body" rows="6" cols="60" required></textarea>
+                </p>
+                <p>
+                    <label for="post-department">Department</label><br>
+                    <select id="post-department" name="department" required>
+                        <option value="">Select department</option>
+                        <option value="software-engineering">Software Engineering</option>
+                        <option value="computer-science">Computer Science</option>
+                        <option value="electrical-engineering">Electrical Engineering</option>
+                        <option value="mechanical-engineering">Mechanical Engineering</option>
+                        <option value="civil-engineering">Civil Engineering</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="post-batch">Academic Batch / Year</label><br>
+                    <select id="post-batch" name="batch" required>
+                        <option value="">Select year</option>
+                        <option value="1">Year 1</option>
+                        <option value="2">Year 2</option>
+                        <option value="3">Year 3</option>
+                        <option value="4">Year 4</option>
+                        <option value="5">Year 5</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="post-course">Course</label><br>
+                    <input type="text" id="post-course" name="course">
+                </p>
+                <p>
+                    <label for="post-tags">Tags (comma separated)</label><br>
+                    <input type="text" id="post-tags" name="tags">
+                </p>
+                <p>
+                    <button type="submit">Submit Post</button>
+                </p>
+            </form>
+        </section>
+
+        <hr>
+
+    </main>
+
+    <footer>
+        <p>Ask a Senior &ndash; Campus Community</p>
+    </footer>
+
+</body>
+
+</html>
