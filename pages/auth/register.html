@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration - Campus Networking System</title>
+  </head>
+  <body>
+    <header>
+      <h1>Campus Networking System</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        |
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Create Your Account</h2>
+      <p>
+        Register to connect with other students and access campus resources.
+      </p>
+
+      <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="fullName">Full Name:</label><br />
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Enter your full name"
+            required
+          />
+          <br /><br />
+
+          <label for="universityId">University ID:</label><br />
+          <input
+            type="text"
+            id="universityId"
+            name="universityId"
+            placeholder="Enter your university ID"
+            required
+          />
+          <br /><br />
+
+          <label for="email">University Email:</label><br />
+          <input
+            type="email"
+            id="email"
+            name="universityEmail"
+            placeholder="example@aastu.edu.et"
+            required
+          />
+          <br /><br />
+
+          <label for="password">Password:</label><br />
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            placeholder="Create a password"
+            required
+          />
+          <br /><br />
+
+          <label for="department">Department:</label><br />
+          <select id="department" name="department" required>
+            <option value="">Select your department</option>
+            <!-- Add the actual department options here -->
+            <option value="software-engineering">Software Engineering</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="electrical-engineering">
+              Electrical Engineering
+            </option>
+          </select>
+          <br /><br />
+
+          <label for="batch">Academic Batch:</label><br />
+          <select id="batch" name="batch" required>
+            <option value="">Select your batch</option>
+            <option value="2023">2023</option>
+            <option value="2024">2024</option>
+            <option value="2025">2025</option>
+            <option value="2026">2026</option>
+          </select>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+          <legend>Profile Information</legend>
+
+          <label for="profilePicture">Profile Picture (Optional):</label><br />
+          <input
+            type="file"
+            id="profilePicture"
+            name="profilePicture"
+            accept="image/*"
+          />
+          <br /><br />
+
+          <label for="biography">Short Biography:</label><br />
+          <textarea
+            id="biography"
+            name="biography"
+            rows="4"
+            cols="40"
+            placeholder="Tell us a little about yourself..."
+          ></textarea>
+          <br /><br />
+
+          <label for="interests">Your Interests:</label><br />
+          <textarea
+            id="interests"
+            name="interests"
+            rows="3"
+            cols="40"
+            placeholder="Example: Web Development, AI, Networking"
+          ></textarea>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+          <legend>Enrollment Verification</legend>
+
+          <p>Please upload your enrollment slip for account verification.</p>
+
+          <label for="enrollmentSlip">Enrollment Slip:</label><br />
+          <input
+            type="file"
+            id="enrollmentSlip"
+            name="enrollmentSlip"
+            accept=".pdf,.jpg,.jpeg,.png"
+            required
+          />
+        </fieldset>
+
+        <br />
+
+        <button type="submit">Create Account</button>
+        <button type="reset">Clear Form</button>
+      </form>
+
+      <p>
+        Already have an account?
+        <a href="login.html">Login here</a>
+      </p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Campus Networking System. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

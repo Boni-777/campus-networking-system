@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Matcher - Campus Networking System</title>
+  </head>
+  <body>
+    <header>
+      <h1>Campus Networking System</h1>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a> |
+        <a href="profile.html">My Profile</a> | <a href="posts.html">Posts</a> |
+        <a href="ask-senior.html">Ask a Senior</a> |
+        <a href="search.html">Search</a> |
+        <a href="project-matcher.html">Project Matcher</a> |
+        <a href="../auth/login.html">Logout</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Project Matcher</h2>
+
+      <p>
+        Find students who share your interests and collaborate on academic
+        projects.
+      </p>
+
+      <section>
+        <h3>Search Project Requests</h3>
+
+        <form action="#" method="get">
+          <label for="searchTitle">Project Title:</label><br />
+          <input
+            type="search"
+            id="searchTitle"
+            name="title"
+            placeholder="Search by project title"
+          />
+          <br /><br />
+
+          <label for="searchCourse">Course:</label><br />
+          <input
+            type="text"
+            id="searchCourse"
+            name="course"
+            placeholder="Enter course name or code"
+          />
+          <br /><br />
+
+          <button type="submit">Search Projects</button>
+        </form>
+      </section>
+
+      <hr />
+
+      <section>
+        <h3>Available Project Requests</h3>
+
+        <article>
+          <h4>Student Management System</h4>
+
+          <p>
+            <strong>Description:</strong>
+            We are looking for students interested in developing a system to
+            manage student information and academic records.
+          </p>
+
+          <p><strong>Course:</strong> Software Engineering</p>
+          <p><strong>Team Size:</strong> 4 members</p>
+          <p><strong>Status:</strong> Open</p>
+
+          <button type="button">View Details</button>
+          <button type="button">Request to Join</button>
+        </article>
+
+        <hr />
+
+        <article>
+          <h4>Online Learning Platform</h4>
+
+          <p>
+            <strong>Description:</strong>
+            A project to develop a platform where students can access learning
+            materials and share educational resources.
+          </p>
+
+          <p><strong>Course:</strong> Internet Programming</p>
+          <p><strong>Team Size:</strong> 5 members</p>
+          <p><strong>Status:</strong> Open</p>
+
+          <button type="button">View Details</button>
+          <button type="button">Request to Join</button>
+        </article>
+
+        <hr />
+
+        <article>
+          <h4>Campus Event Management System</h4>
+
+          <p>
+            <strong>Description:</strong>
+            A system for organizing campus events, managing registrations and
+            sharing event information.
+          </p>
+
+          <p><strong>Course:</strong> Software Engineering</p>
+          <p><strong>Team Size:</strong> 3 members</p>
+          <p><strong>Status:</strong> Open</p>
+
+          <button type="button">View Details</button>
+          <button type="button">Request to Join</button>
+        </article>
+      </section>
+
+      <hr />
+
+      <section>
+        <h3>Create a Project Request</h3>
+
+        <p>
+          Have a project idea? Create a request and find students who are
+          interested in working with you.
+        </p>
+
+        <form action="#" method="post">
+          <label for="projectTitle">Project Title:</label><br />
+          <input
+            type="text"
+            id="projectTitle"
+            name="title"
+            placeholder="Enter project title"
+            required
+          />
+          <br /><br />
+
+          <label for="projectDescription">Project Description:</label><br />
+          <textarea
+            id="projectDescription"
+            name="description"
+            rows="5"
+            cols="40"
+            placeholder="Describe your project idea..."
+            required
+          ></textarea>
+          <br /><br />
+
+          <label for="projectCourse">Related Course (Optional):</label><br />
+          <input
+            type="text"
+            id="projectCourse"
+            name="course"
+            placeholder="Enter course name"
+          />
+          <br /><br />
+
+          <label for="teamSize">Required Team Size:</label><br />
+          <input
+            type="number"
+            id="teamSize"
+            name="teamSize"
+            min="1"
+            max="20"
+            required
+          />
+          <br /><br />
+
+          <button type="submit">Create Project Request</button>
+          <button type="reset">Clear Form</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Campus Networking System. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
